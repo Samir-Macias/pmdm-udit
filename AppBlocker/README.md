@@ -15,6 +15,15 @@ Aplicación Android para gestionar reglas locales de filtrado de llamadas y clas
 
 > **Alcance del filtro SMS:** la aplicación clasifica y conserva una copia local de SMS recibidos; no los bloquea ni los elimina de la aplicación de mensajería del teléfono. No sustituye a la aplicación SMS predeterminada.
 
+## Capturas de pantalla realizadas en dispositivo / emulador
+
+Se han incorporado las siguientes capturas reales de la aplicación en la carpeta `docs/evidencias/`:
+
+1. **[pantalla_principal.png](./evidencias/pantalla_principal.png)**: Pantalla principal de la aplicación mostrando la regla de bloqueo configurada (`400`) y las opciones de gestión.
+2. **[lista_blanca.png](./evidencias/lista_blanca.png)**: Pestaña de gestión de la lista blanca de números exentos.
+3. **[registro_actividad.png](./evidencias/registro_actividad.png)**: Ventana de diálogo con el registro de actividad (Call Logs) y estadísticas de llamadas bloqueadas y permitidas.
+4. **[filtro_sms.png](./evidencias/filtro_sms.png)**: Pantalla del filtro inteligente de SMS y bandeja clasificada.
+
 ## Decisiones técnicas y funcionamiento
 
 - **Android nativo con Kotlin.** La interfaz usa vistas XML y `RecyclerView`.
